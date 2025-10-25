@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p{
+    font-weight: bold;
+    text-align: center;
+}
+
+h1{
+    font: bolder 3em 'Times New Roman, Times, serif';
+    text-decoration: underline;
+    text-align: center;
+    background-color: rgb(160, 32, 160);
+}
+
+h1::first-letter{
+    color: blue;
+    font-size: 1.5em;
+}
+
+.tarefas{
+    list-style-type: none;
+    color: rgb(0, 0, 0);
+    background-color: gray;
+    padding: 0;
+    font-size: 1.5em;
+}
+
+.item:hover{
+    background-color: lightblue;
+}
+
+.item:nth-child(2){
+    background-color: rgb(255, 173, 21);
+}
+
+.item::before{
+    content: "\2714";
+}
+
+.item:active{
+    background-color: rgb(18, 155, 13);
+}

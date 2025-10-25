@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="shortcut icon" href="mídia/favicon.ico" type="image/x-icon">
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap');
+       @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+       body{
+        text-align: center;
+        background: fixed;
+        background-image: linear-gradient(to top, #4400E6, #DA04E5, #8F00E6);
+       }
+
+       main{
+        background-color: antiquewhite;
+        border-radius:5px;
+        box-shadow: 5px 5px 15px black;
+        width: 620px;
+        padding: 10px;
+        margin: auto;
+       }
+       
+       h1{
+            font: normal 600 3em "Roboto Condensed", serif;
+            text-shadow: 1px 1px 2px rgb(0, 0, 0);
+        }
+
+        h2{
+            font: normal bold 2em "Roboto Condensed", serif;
+            text-shadow: 1px 1px 2px rgb(0, 0, 0);
+        }
+
+        p{
+            font: italic normal 1.5em "Gravitas", sans-serif;
+            text-align: center;    
+        }
+
+        h3{
+            font: bold 2em "Roboto Condensed", serif;
+            text-shadow: 1px 1px 2px rgb(0, 0, 0);
+        }
+        
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Título</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, sit. Dolorum porro aliquid atque fugit voluptates facere nulla nemo quam consequuntur, pariatur deleniti quaerat maxime, enim laudantium, aliquam animi velit!</p>
+        <h2>Subtítulo</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corporis eaque voluptas non soluta, ut, tempore architecto dicta et reprehenderit modi accusamus fugit voluptatem commodi. Nihil nostrum incidunt doloribus non mollitia?</p>
+        <h3>Subtítulo</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus cumque molestiae odio dignissimos dolore? Ipsa officiis maxime natus beatae nesciunt, neque consequatur eligendi odit veritatis quas ipsam architecto necessitatibus. Tempore?</p>
+        <picture>
+            <source media="(max-width: 750px)" srcset="mídia/Genji-pixel-art-mini.png" type="image/png">
+            <source media="(max-width: 1050px)" srcset="mídia/Genji-pixel-art-media.png" type="image/png">
+            <img src="mídia/Genji-pixel-art.png" alt="Genji imagem flexível">
+        </picture>
+        <p>Áudio:</p>
+        <audio preload controls loop src="mídia/Fearless.mp3"></audio>
+        <a href="http://youtube.com" target="_blank" rel="external">Site aleatório</a>
+    </main>
+</body>
+</html>
